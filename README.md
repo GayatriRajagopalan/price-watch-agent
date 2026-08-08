@@ -86,6 +86,7 @@ honest caveats:
 - **This is a single-product watcher**, run manually or on a schedule
   you set up yourself - there's no built-in scheduler here.
 
+
 ## What this project demonstrates
 
 - Tool-calling / function-calling with an LLM-driven planning loop
@@ -94,3 +95,7 @@ honest caveats:
   deterministic filtering and LLM judgment
 - A genuinely adaptive agent - the same code produces different
   execution paths depending on what it discovers at runtime
+
+## License
+
+This project is licensed under the MIT License.
